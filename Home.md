@@ -1,3 +1,5 @@
+all information can be found on: [https://community.dynatrace.com/community/display/DL/Performance+Signature+Plugin](https://community.dynatrace.com/community/display/DL/Performance+Signature+Plugin)
+
 ## Installation
 1. Download the right .hpi file from above
 1. Open the „Manage <Jenkins/Hudson“ section inside the CI-Servers web interface
